@@ -1222,8 +1222,8 @@ const FileStatus = {
   NeedPassword: 9
 };
 
-const buildVersion = '4.1.2';
-const buildNumber = 37;
+const buildVersion = '9.3.1';
+const buildNumber = 11;
 
 exports.TaskQueueData = TaskQueueData;
 exports.CMailMergeSendData = CMailMergeSendData;
